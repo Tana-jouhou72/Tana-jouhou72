@@ -1,6 +1,6 @@
 ## Hi, I'm Tana 👋
-CS student at Toyohashi University of Technology, interested in applied ML, NLP and RAG.
-豊橋技術科学大学 情報・知能工学系の学生です。機械学習・自然言語処理・RAGに取り組んでいます。
+CS student at Toyohashi University of Technology, interested in applied ML, Data Science and AI.
+豊橋技術科学大学 情報・知能工学系の学生です。機械学習・データサイエンス・AIに興味があります。
 
 🔍 Looking for a long-term ML / AI engineering internship (長期インターン)
 
