@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Tana 👋
+CS student at Toyohashi University of Technology, interested in applied ML, NLP and RAG.
+豊橋技術科学大学 情報・知能工学系の学生です。機械学習・自然言語処理・RAGに取り組んでいます。
 
-<!--
-**Tana-jouhou72/Tana-jouhou72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔍 Looking for a long-term ML / AI engineering internship (長期インターン)
 
-Here are some ideas to get you started:
+### Projects
+- **[BookRAG](https://github.com/Tana-jouhou72/bookrag)**: local RAG over technical PDFs, Hit@3 100% on 20 questions
+- **[sst2-sentiment-app](https://github.com/Tana-jouhou72/sst2-sentiment-app)**: BERT fine-tuned with my own PyTorch loop, 93.2% accuracy on SST-2
+- **[ncf-thesis-viz](https://github.com/Tana-jouhou72/ncf-thesis-viz)**: kosen thesis on neural collaborative filtering, 4.47% lower RMSE on 3M ratings
+- **[Kotoba](https://github.com/Tana-jouhou72/kotoba)**: Japanese vocabulary app using an LLM API
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Links
+- Hugging Face: https://huggingface.co/TanaPeacer
+
+**Skills:** Python, PyTorch, scikit-learn, Hugging Face Transformers, Git, Docker
